@@ -1,0 +1,4 @@
+Raton:10:15.0
+Teclado:3:25.0
+Auriculares:5:40.0
+Alfombrilla:12:10.0
